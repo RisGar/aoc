@@ -1,0 +1,6 @@
+(executables
+ (public_names day01 day02)
+ (names day01 day02)
+ (libraries advent core)
+ (preprocess
+  (pps ppx_jane)))
